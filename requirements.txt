@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+llama-index
+llama-index-llms-groq
+llama-index-embeddings-huggingface
+sentence-transformers
+pypdf
